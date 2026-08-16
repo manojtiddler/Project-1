@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>S SARAN — Cybersecurity Enthusiast &amp; Aspiring VAPT Engineer</title>
+<meta name="description" content="Portfolio of S Saran — Cybersecurity student, aspiring Junior Penetration Tester and VAPT Engineer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-bracket">&lt; <span id="loader-text">initializing_portfolio.sh</span> /&gt;</div>
+  <div class="loader-bar"></div>
+</div>
+
+<div id="grid-bg"></div>
+<div id="particles"></div>
+<div id="cursor-glow"></div>
+
+<header>
+  <div class="logo">S<span>_</span>SARAN</div>
+  <nav>
+    <ul id="nav-list">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certs</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#ctf">CTF</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div id="menu-toggle" onclick="document.getElementById('nav-list').classList.toggle('open')">
+    <span></span><span></span><span></span>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow">STATUS: ONLINE</div>
+      <div style="font-family:var(--mono);color:var(--text-dim);font-size:15px;">Hi, I'm</div>
+      <h1>S SARAN</h1>
+      <div class="role-line">&gt; <span id="typed-role"></span></div>
+      <p class="desc">Cybersecurity student focused on offensive security — enumerating attack surfaces, breaking web applications intentionally, and documenting findings the way a real engagement report would.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">Download Resume</a>
+        <a class="btn btn-ghost" href="#contact">Contact Me</a>
+      </div>
+      <div class="hero-socials">
+        <a class="icon-btn" href="#" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a class="icon-btn" href="#" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="terminal">
+      <div class="terminal-bar">
+        <div class="terminal-dot" style="background:#ff5f56;"></div>
+        <div class="terminal-dot" style="background:#ffbd2e;"></div>
+        <div class="terminal-dot" style="background:#27c93f;"></div>
+        <div class="terminal-title">saran@kali: ~/recon</div>
+      </div>
+      <div class="terminal-body" id="terminal-body"></div>
+    </div>
+  </div>
+  <div class="scroll-indicator"><div class="mouse"></div>SCROLL</div>
+</section>
+
+<section class="section" id="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-photo reveal">[ PROFILE_PHOTO.jpg ]<br>upload placeholder</div>
+      <div class="about-text reveal">
+        <span class="tag">About Me</span>
+        <h2 style="font-family:var(--display);font-size:34px;margin-bottom:20px;">Building an offensive security foundation, one CTF at a time.</h2>
+        <p>I'm <strong>S Saran</strong>, a <strong>B.E Computer Science Engineering</strong> student at <strong>Anna University</strong>, expected to graduate in <strong>2028</strong>, currently holding a <strong>CGPA of 8.0</strong>.</p>
+        <p>I'm passionate about <strong>offensive security</strong> — learning ethical hacking methodically, from networking fundamentals up through <strong>web application security</strong>. Most of my learning happens hands-on, through <strong>CTF challenges</strong> on platforms like Hack The Box and TryHackMe.</p>
+        <p>Every box I root, every lab I complete, and every writeup I read pushes my penetration testing skills further — with the long-term goal of working professionally as a <strong>VAPT Engineer</strong>.</p>
+        <div class="about-facts">
+          <div class="fact"><b>DEGREE</b>B.E Computer Science Engineering</div>
+          <div class="fact"><b>UNIVERSITY</b>Anna University</div>
+          <div class="fact"><b>GRADUATION</b>Expected 2028</div>
+          <div class="fact"><b>CGPA</b>8.0 / 10</div>
+        </div>
+        <div class="stats-row">
+          <div class="stat-card glass"><div class="stat-num" data-count="12">0</div><div class="stat-label">Projects</div></div>
+          <div class="stat-card glass"><div class="stat-num" data-count="40">0</div><div class="stat-label">CTF Challenges</div></div>
+          <div class="stat-card glass"><div class="stat-num" data-count="3">0</div><div class="stat-label">Certificates</div></div>
+          <div class="stat-card glass"><div class="stat-num" data-count="65">0</div><div class="stat-label">Learning %</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="skills" style="background:var(--bg2);">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="tag">Skills</span>
+      <h2>Toolkit &amp; Technical Range</h2>
+      <p>What I use day to day — from writing exploit-adjacent scripts to enumerating targets.</p>
+    </div>
+    <div class="skills-cols">
+      <div class="skill-card glass reveal">
+        <h3>Programming</h3>
+        <div class="skill-item"><div class="skill-item-top"><span>Python</span><span>80%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-w="80"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>JavaScript</span><span>65%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-w="65"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>HTML / CSS</span><span>85%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-w="85"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>SQL</span><span>60%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-w="60"></div></div></div>
+      </div>
+      <div class="skill-card glass reveal">
+        <h3>Networking &amp; Linux</h3>
+        <div class="skill-item"><div class="skill-item-top"><span>TCP/IP &amp; OSI Model</span><span>75%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-w="75"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>DNS / HTTP</span><span>70%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-w="70"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>Bash</span><span>68%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-w="68"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>Kali / Ubuntu</span><span>78%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-w="78"></div></div></div>
+      </div>
+      <div class="skill-card glass reveal">
+        <h3>Cybersecurity</h3>
+        <div class="skill-item"><div class="skill-item-top"><span>OWASP Top 10</span><span>72%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-w="72"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>Burp Suite / Nmap</span><span>75%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-w="75"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>Gobuster / Dirsearch / Nikto</span><span>70%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-w="70"></div></div></div>
+        <div class="skill-item"><div class="skill-item-top"><span>Hydra / Metasploit / Wireshark</span><span>60%</span></div><div class="skill-bar"><div class="skill-bar-fill" data-w="60"></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="certifications">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="tag">Certifications</span>
+      <h2>Credentials &amp; Learning Paths</h2>
+      <p>Completed, in progress, and the milestones ahead.</p>
+    </div>
+    <div class="cert-list">
+      <div class="cert-item reveal">
+        <div class="cert-dot">✓</div>
+        <div class="cert-card glass">
+          <div><h4>Google Cybersecurity Professional Certificate</h4><div class="cert-meta">Completed — 2026</div></div>
+          <span class="status-pill status-active">Completed</span>
+          <a class="btn btn-ghost" style="padding:8px 16px;font-size:11px;" href="#">View Credential</a>
+        </div>
+      </div>
+      <div class="cert-item reveal">
+        <div class="cert-dot">~</div>
+        <div class="cert-card glass">
+          <div><h4>CompTIA Security+</h4><div class="cert-meta">In Progress — Target 2026</div></div>
+          <span class="status-pill status-progress">In Progress</span>
+          <a class="btn btn-ghost" style="padding:8px 16px;font-size:11px;" href="#">View Credential</a>
+        </div>
+      </div>
+      <div class="cert-item reveal">
+        <div class="cert-dot">~</div>
+        <div class="cert-card glass">
+          <div><h4>eJPT — eLearnSecurity Junior Penetration Tester</h4><div class="cert-meta">In Progress</div></div>
+          <span class="status-pill status-progress">In Progress</span>
+          <a class="btn btn-ghost" style="padding:8px 16px;font-size:11px;" href="#">View Credential</a>
+        </div>
+      </div>
+      <div class="cert-item reveal">
+        <div class="cert-dot">◇</div>
+        <div class="cert-card glass">
+          <div><h4>PNPT — Practical Network Penetration Tester</h4><div class="cert-meta">Planned</div></div>
+          <span class="status-pill status-goal">Future Goal</span>
+          <a class="btn btn-ghost" style="padding:8px 16px;font-size:11px;" href="#">View Credential</a>
+        </div>
+      </div>
+      <div class="cert-item reveal">
+        <div class="cert-dot">◇</div>
+        <div class="cert-card glass">
+          <div><h4>OSCP — Offensive Security Certified Professional</h4><div class="cert-meta">Future Goal</div></div>
+          <span class="status-pill status-goal">Future Goal</span>
+          <a class="btn btn-ghost" style="padding:8px 16px;font-size:11px;" href="#">View Credential</a>
+        </div>
+      </div>
+      <div class="cert-item reveal">
+        <div class="cert-dot">✓</div>
+        <div class="cert-card glass">
+          <div><h4>Hack The Box Academy — Pathways</h4><div class="cert-meta">Ongoing</div></div>
+          <span class="status-pill status-active">Active</span>
+          <a class="btn btn-ghost" style="padding:8px 16px;font-size:11px;" href="#">View Credential</a>
+        </div>
+      </div>
+      <div class="cert-item reveal">
+        <div class="cert-dot">✓</div>
+        <div class="cert-card glass">
+          <div><h4>TryHackMe Learning Paths</h4><div class="cert-meta">Ongoing</div></div>
+          <span class="status-pill status-active">Active</span>
+          <a class="btn btn-ghost" style="padding:8px 16px;font-size:11px;" href="#">View Credential</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="projects" style="background:var(--bg2);">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="tag">Projects</span>
+      <h2>Selected Work</h2>
+      <p>Frontend builds and security-flavored tools I've shipped.</p>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card glass reveal">
+        <div class="project-thumb">[ E-Sevai Portal — Screenshot ]</div>
+        <div class="project-body">
+          <h3>E-Sevai Portal</h3>
+          <p>Responsive frontend website that simplifies access to Tamil Nadu Government services.</p>
+          <div class="feat-list"><span>OTP Login UI</span><span>Land Records</span><span>Modern Dashboard</span></div>
+          <div class="chip-row">
+            <span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card glass reveal">
+        <div class="project-thumb">[ Password Strength Checker ]</div>
+        <div class="project-body">
+          <h3>Password Strength Checker</h3>
+          <p>A live tool for evaluating password strength using entropy-based scoring.</p>
+          <div class="feat-list"><span>Entropy Score</span><span>Strength Meter</span><span>Live Suggestions</span></div>
+          <div class="chip-row">
+            <span class="chip">JavaScript</span><span class="chip">HTML</span><span class="chip">CSS</span>
+          </div>
+        </div>
+      </div>
+      <div class="project-card glass reveal">
+        <div class="project-thumb">[ Portfolio Website ]</div>
+        <div class="project-body">
+          <h3>Portfolio Website</h3>
+          <p>This site — a premium, glassmorphic personal portfolio built with layered animation.</p>
+          <div class="feat-list"><span>Glass UI</span><span>Motion Design</span><span>Fully Responsive</span></div>
+          <div class="chip-row">
+            <span class="chip">React</span><span class="chip">Tailwind</span><span class="chip">Framer Motion</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="journey">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="tag">Cybersecurity Journey</span>
+      <h2>How I Got Here</h2>
+    </div>
+    <div class="journey">
+      <div class="journey-item reveal">
+        <div class="journey-year">2026</div>
+        <h4>Started Cybersecurity Learning</h4>
+        <div class="tag-row">
+          <span class="chip">Networking</span><span class="chip">Linux</span><span class="chip">Python</span><span class="chip">Web Security</span>
+        </div>
+      </div>
+      <div class="journey-item reveal">
+        <div class="journey-year">2026</div>
+        <h4>CTFs &amp; Hands-on Labs</h4>
+        <div class="tag-row">
+          <span class="chip">Hack The Box</span><span class="chip">TryHackMe</span>
+        </div>
+      </div>
+      <div class="journey-item reveal">
+        <div class="journey-year">Ahead</div>
+        <h4>Future Goals</h4>
+        <div class="tag-row">
+          <span class="chip">eJPT</span><span class="chip">Bug Bounty</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="ctf" style="background:var(--bg2);">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="tag">CTF Progress</span>
+      <h2>Capture The Flag</h2>
+      <p>Active learning across three main platforms.</p>
+    </div>
+    <div class="ctf-grid">
+      <div class="ctf-card glass reveal">
+        <div class="platform"><h3>Hack The Box</h3><span class="badge">Active</span></div>
+        <div class="progress-track"><div class="progress-fill" data-w="55"></div></div>
+        <div class="ctf-note">Currently working on OS identification &amp; enumeration challenges.</div>
+      </div>
+      <div class="ctf-card glass reveal">
+        <div class="platform"><h3>TryHackMe</h3><span class="badge">Active</span></div>
+        <div class="progress-track"><div class="progress-fill" data-w="62"></div></div>
+        <div class="ctf-note">Working through guided learning paths in offensive security.</div>
+      </div>
+      <div class="ctf-card glass reveal">
+        <div class="platform"><h3>PortSwigger Labs</h3><span class="badge">Active</span></div>
+        <div class="progress-track"><div class="progress-fill" data-w="40"></div></div>
+        <div class="ctf-note">Focused on web application vulnerability labs.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="tag">Services</span>
+      <h2>What I Can Help With</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card glass reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 2 3 6v6c0 5 4 8.5 9 10 5-1.5 9-5 9-10V6l-9-4z"/></svg></div>
+        <h3>Web Application Security Testing</h3>
+        <p>Manual review and testing of web apps against common vulnerability classes.</p>
+      </div>
+      <div class="service-card glass reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+        <h3>Vulnerability Assessment</h3>
+        <p>Systematic identification and prioritization of security weaknesses.</p>
+      </div>
+      <div class="service-card glass reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 4h16v16H4z"/><path d="M9 9h6v6H9z"/></svg></div>
+        <h3>Basic Penetration Testing</h3>
+        <p>Controlled, permission-based testing to surface exploitable issues.</p>
+      </div>
+      <div class="service-card glass reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 2v20M2 12h20"/></svg></div>
+        <h3>Network Security Assessment</h3>
+        <p>Reviewing network configuration and exposure across hosts and services.</p>
+      </div>
+      <div class="service-card glass reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/></svg></div>
+        <h3>Security Consultation</h3>
+        <p>Guidance on hardening applications and infrastructure early.</p>
+      </div>
+      <div class="service-card glass reveal">
+        <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg></div>
+        <h3>Security Reports</h3>
+        <p>Clear, structured writeups documenting findings and remediation steps.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="experience" style="background:var(--bg2);">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="tag">Experience</span>
+      <h2>Learning Experience</h2>
+    </div>
+    <div class="exp-grid">
+      <div class="exp-card glass reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 4h16v16H4z"/></svg>
+        <h4>Personal Projects</h4><p>Self-directed builds &amp; tools</p>
+      </div>
+      <div class="exp-card glass reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 2 3 6v6c0 5 4 8.5 9 10 5-1.5 9-5 9-10V6l-9-4z"/></svg>
+        <h4>CTFs</h4><p>Hack The Box &amp; TryHackMe</p>
+      </div>
+      <div class="exp-card glass reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="12" cy="12" r="9"/></svg>
+        <h4>Labs</h4><p>PortSwigger &amp; guided rooms</p>
+      </div>
+      <div class="exp-card glass reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/></svg>
+        <h4>Self Learning</h4><p>Docs, writeups &amp; research</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="testimonials">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="tag">Testimonials</span>
+      <h2>What Peers Say</h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card glass reveal">
+        <div class="testi-quote">"Saran approaches every CTF box methodically — enumeration first, assumptions last."</div>
+        <div class="testi-person"><div class="testi-avatar"></div><div><div class="testi-name">Placeholder Name</div><div class="testi-role">CTF Teammate</div></div></div>
+      </div>
+      <div class="testi-card glass reveal">
+        <div class="testi-quote">"One of the more consistent learners in our security study group — always documenting."</div>
+        <div class="testi-person"><div class="testi-avatar"></div><div><div class="testi-name">Placeholder Name</div><div class="testi-role">Classmate, Anna University</div></div></div>
+      </div>
+      <div class="testi-card glass reveal">
+        <div class="testi-quote">"Picked up Burp Suite workflows faster than most people I've mentored."</div>
+        <div class="testi-person"><div class="testi-avatar"></div><div><div class="testi-name">Placeholder Name</div><div class="testi-role">Security Mentor</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="blog" style="background:var(--bg2);">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="tag">Blog</span>
+      <h2>Writeups In Progress</h2>
+      <p>Notes I'm turning into full posts.</p>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card glass reveal"><span class="blog-tag">WEB SECURITY</span><h3>OWASP Top 10, Explained Simply</h3><p>Breaking down each risk category with practical examples.</p><span class="blog-soon">Coming soon →</span></div>
+      <div class="blog-card glass reveal"><span class="blog-tag">RECON</span><h3>A Practical Nmap Guide</h3><p>Scan flags I actually use during recon, and why.</p><span class="blog-soon">Coming soon →</span></div>
+      <div class="blog-card glass reveal"><span class="blog-tag">TOOLING</span><h3>Burp Suite Basics</h3><p>Setting up your first intercepting proxy workflow.</p><span class="blog-soon">Coming soon →</span></div>
+      <div class="blog-card glass reveal"><span class="blog-tag">LINUX</span><h3>Linux for Hackers</h3><p>The command-line habits worth building early.</p><span class="blog-soon">Coming soon →</span></div>
+      <div class="blog-card glass reveal"><span class="blog-tag">AUTOMATION</span><h3>Python Automation for Recon</h3><p>Scripting the repetitive parts of enumeration.</p><span class="blog-soon">Coming soon →</span></div>
+      <div class="blog-card glass reveal"><span class="blog-tag">EXPLOITATION</span><h3>Web Exploitation Fundamentals</h3><p>Common vuln classes and how to test for them safely.</p><span class="blog-soon">Coming soon →</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="section-inner">
+    <div class="section-head reveal">
+      <span class="tag">Contact</span>
+      <h2>Let's Talk Security</h2>
+      <p>Open to internships, collaborations, and CTF teams.</p>
+    </div>
+    <div class="contact-grid">
+      <form class="contact-form glass reveal" onsubmit="event.preventDefault(); this.querySelector('.form-status').textContent='Message noted — this is a demo form.';">
+        <div class="form-row">
+          <div class="field"><label>NAME</label><input type="text" placeholder="Your name" required></div>
+          <div class="field"><label>EMAIL</label><input type="email" placeholder="you@example.com" required></div>
+        </div>
+        <div class="field" style="margin-bottom:16px;"><label>SUBJECT</label><input type="text" placeholder="What's this about?"></div>
+        <div class="field" style="margin-bottom:20px;"><label>MESSAGE</label><textarea rows="5" placeholder="Write your message..." required></textarea></div>
+        <div style="display:flex;gap:14px;flex-wrap:wrap;align-items:center;">
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <a class="btn btn-ghost" href="#">Download Resume</a>
+        </div>
+        <div class="form-status" style="margin-top:14px;font-family:var(--mono);font-size:12px;color:var(--green);"></div>
+      </form>
+      <div class="contact-info reveal">
+        <div class="contact-info-item glass"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M4 4h16v16H4z"/><path d="m4 6 8 7 8-7"/></svg><div><b>Email</b><span>saran.security@example.com</span></div></div>
+        <div class="contact-info-item glass"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><div><b>LinkedIn</b><span>linkedin.com/in/s-saran</span></div></div>
+        <div class="contact-info-item glass"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg><div><b>GitHub</b><span>github.com/s-saran</span></div></div>
+        <div class="contact-info-item glass"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 21s-7-6.4-7-11.5A7 7 0 0 1 19 9.5C19 14.6 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.2"/></svg><div><b>Location</b><span>India</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-links">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#ctf">CTF</a><a href="#contact">Contact</a>
+  </div>
+  <div id="back-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Back to top">↑</div>
+  <div class="footer-bottom">© 2026 S Saran. Built with intent, not templates. // status: still_learning</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
